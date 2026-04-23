@@ -1,0 +1,19 @@
+{
+  "name": "git-ai",
+  "version": "1.0.0",
+  "description": "AI-powered GitHub Repository Assistant using RAG",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@langchain/community": "^0.0.45",
+    "@langchain/core": "^1.1.41",
+    "@langchain/ollama": "^0.0.1",
+    "axios": "^1.6.8",
+    "dotenv": "^16.4.5",
+    "inquirer": "^9.2.19",
+    "langchain": "^0.1.34"
+  }
+}
