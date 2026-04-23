@@ -71,7 +71,7 @@ export const askQuestion = async (question, vectorStore) => {
   // 4. Route Prompt
   const templateStr = routePrompt(question);
   
-  // 5. Build LCEL Chain
+  // 5. Build LCEL Chain (LangChain Expression Language)
   const model = new ChatOllama({
     model: OLLAMA_MODEL,
     baseUrl: OLLAMA_BASE_URL,
