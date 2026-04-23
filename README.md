@@ -1,4 +1,4 @@
-# 🚀 GitAI — AI that Understands Any GitHub Repository
+# GitAI — AI that Understands Any GitHub Repository   ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 > Ask questions about any GitHub repo and get **code-grounded answers with file references** — no hallucinations.
 
@@ -14,10 +14,10 @@ Most “AI repo tools”:
 
 **GitAI fixes that.**
 
-✅ Every answer is grounded in real files
-✅ Strict no-hallucination system
-✅ File-referenced explanations (`[filePath]`)
-✅ Works on any public GitHub repository
+- ✅ Every answer is grounded in real files
+- ✅ Strict no-hallucination system
+- ✅ File-referenced explanations (`[filePath]`)
+- ✅ Works on any public GitHub repository
 
 ---
 
@@ -170,6 +170,19 @@ This is NOT a basic RAG demo.
 ## 🤝 Contributing
 
 PRs are welcome. Feel free to improve retrieval, UX, or add features.
+
+---
+
+## 📝 License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+
+---
+
+## 👨‍💻 Author
+
+Taran Mesala  
+GitHub: https://github.com/Taran1508
 
 ---
 

@@ -4,8 +4,16 @@
   "description": "AI-powered GitHub Repository Assistant using RAG",
   "main": "src/index.js",
   "type": "module",
+  "author": {
+    "name": "Taran Mesala",
+    "url": "https://github.com/Taran1508"
+  },
+  "license": "MIT",
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "start:ollama": "ollama serve",
+    "start:all": "npm run start:ollama & npm start",
+    "pull:models": "ollama pull llama3 && ollama pull nomic-embed-text"
   },
   "dependencies": {
     "@langchain/community": "^0.0.45",
